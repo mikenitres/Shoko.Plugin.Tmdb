@@ -5,6 +5,25 @@
   "name": "TMDB",
   "overview": "This is a stub manifest, not the published one. If you are reading it as a repository feed, you are on the wrong branch: the published identity and releases live on this repository's `metadata` branch, at `manifest.json`. CI pulls that file over this one before it builds anything. This copy exists so a local build has an id to match against.",
   "authors": "Shoko Team",
-  "repository_url": "https://github.com/ShokoAnime/Shoko.Plugin.Tmdb",
-  "releases": []
+  "repository_url": "https://github.com/mikenitres/Shoko.Plugin.Tmdb",
+  "releases": [
+    {
+      "version": "1.4.3.1",
+      "tag": "v1.4.3.1",
+      "released_at": "2026-12-30T05:22:27.0000000Z",
+      "channel": "Stable",
+      "release_notes": "Testing TMDB movie earleist date fetch fix in Shokfin.",
+      "dependencies": [],
+      "archives": [
+        {
+          "runtime": "any",
+          "abstraction": "6.0.0",
+          "url": "https://github.com/mikenitres/Shoko.Plugin.Tmdb/releases/download/v1.4.3.1/TMDB-v1.4.3.1-any.zip",
+          "checksum": "sha256:914317aac6755e7b1c5c3182161b14d5d2fbd25729d2abd75b5e7958ee4523a8",
+          "packed_size": 621351,
+          "unpacked_size": 2168886
+        }
+      ]
+    }
+  ]
 }

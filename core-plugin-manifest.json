@@ -1,0 +1,881 @@
+[
+  {
+    "id": "e73c1e23-111a-4cf0-bab8-054b738c5101",
+    "name": "AniList",
+    "overview": "Supplies AniList anime metadata, images, cast and crew, tags, studios, relations, recommendations and broadcast times for the `anilist` metadata source, through Shoko's metadata provider contract.",
+    "authors": "Shoko Team",
+    "repository_url": "https://github.com/ShokoAnime/Shoko.Plugin.Anilist",
+    "tags": [
+      "metadata-provider",
+      "metadata-auto-linker",
+      "metadata-series-linker",
+      "suspension-provider",
+      "airing-scheduler",
+      "service-registration"
+    ],
+    "thumbnail_url": "https://raw.githubusercontent.com/ShokoAnime/Shoko.Plugin.Anilist/stable/source/Assets/thumbnail.svg",
+    "icon_url": "https://raw.githubusercontent.com/ShokoAnime/Shoko.Plugin.Anilist/stable/source/Assets/icon.svg",
+    "is_meta": false,
+    "releases": [
+      {
+        "version": "1.5.3",
+        "tag": "v1.5.3",
+        "released_at": "2026-11-27T20:12:08.2703713Z",
+        "channel": "Stable",
+        "release_notes": "Built for the stable `Shoko.Abstractions` `6.0.0` of Shoko Server 6.0.0. No other changes.\n\nRequires Shoko Server with `Shoko.Abstractions` `6.0.0`.",
+        "is_meta": false,
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.Anilist/releases/download/v1.5.3/AniList-v1.5.3-any.zip",
+            "checksum": "sha256:13e0fb7529cfb247f13f01b655625ae8564043840c6a72630b2d2781cb3e6e6d",
+            "packed_size": 219206,
+            "unpacked_size": 710107
+          }
+        ]
+      },
+      {
+        "version": "1.5.2",
+        "tag": "v1.5.2",
+        "released_at": "2026-11-19T21:42:48.2822351Z",
+        "channel": "Stable",
+        "release_notes": "- AniList's placeholder pictures (the `default.jpg` it hands out for a person, character or anime without one) are no longer stored as images. Earlier versions linked that one file to every such entry, tens of thousands on a large library, which made reading cast and crew slow.\n- The placeholders already stored are removed, with their links, the next time the server starts.\n\nRequires Shoko Server with `Shoko.Abstractions` `6.0.0-alpha.131`.",
+        "is_meta": false,
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.Anilist/releases/download/v1.5.2/AniList-v1.5.2-any.zip",
+            "checksum": "sha256:c6afb5cae0074b60f82c68a5a22280148fcd2f75ab4d8f279a8eab9e3407145f",
+            "packed_size": 219208,
+            "unpacked_size": 710107
+          }
+        ]
+      },
+      {
+        "version": "1.5.1",
+        "tag": "v1.5.1",
+        "released_at": "2026-11-15T15:20:26.3176383Z",
+        "channel": "Stable",
+        "release_notes": "- Added settings to switch off downloading cast and crew, relations and recommendations. A full refresh clears what was stored while a switch is off.\n- Characters' native names are now labelled by their anime's language.\n- Rewrote the README.\n\nRequires Shoko Server with `Shoko.Abstractions` `6.0.0-alpha.131`.",
+        "is_meta": false,
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.Anilist/releases/download/v1.5.1/AniList-v1.5.1-any.zip",
+            "checksum": "sha256:8eb31e2bbec44fce73ce7079cb68cce25699c77d533514606ce461835fe0dd43",
+            "packed_size": 218097,
+            "unpacked_size": 706612
+          }
+        ]
+      },
+      {
+        "version": "1.5.0",
+        "tag": "v1.5.0",
+        "released_at": "2026-10-16T06:55:02.1857953Z",
+        "channel": "Stable",
+        "release_notes": "People are now named like every other entry: a person's or character's full name is their main title, as romaji, or pinyin or a Korean transcription for a Chinese or Korean one, their native name an official title in their own language, and their description an English overview.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.108`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.Anilist/releases/download/v1.5.0/AniList-v1.5.0-any.zip",
+            "checksum": "sha256:dea8c3d1aecbee5f9c57cb9ea3e9c9551e322d7488a6d5d4e33ae6569934055e"
+          }
+        ]
+      },
+      {
+        "version": "1.4.0",
+        "tag": "v1.4.0",
+        "released_at": "2026-10-15T09:39:31.5952184Z",
+        "channel": "Stable",
+        "release_notes": "Its settings are now the plugin's own settings, so a client can open them from the plugin. Otherwise behaves as before.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.107`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.Anilist/releases/download/v1.4.0/AniList-v1.4.0-any.zip",
+            "checksum": "sha256:433e31b1b173b0148ee5b9fe717858298c5893cbd0b3a24b4332d71698b6055f"
+          }
+        ]
+      },
+      {
+        "version": "1.3.1",
+        "tag": "v1.3.1",
+        "released_at": "2026-10-13T19:32:28.5078192Z",
+        "channel": "Stable",
+        "release_notes": "Rebuilt against the abstractions `6.0.0-alpha.104` release, which moved the configuration UI attributes. Nothing else changed.\n\nThe plugin now lives in the Shoko organisation and can be installed from the Shoko Core Repository.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.104`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.Anilist/releases/download/v1.3.1/AniListMetadata-v1.3.1-any.zip",
+            "checksum": "sha256:a9940addb90c793efa1dc9381e3294f0b4636e11c55b94785260a731d88b657f"
+          }
+        ]
+      },
+      {
+        "version": "1.3.0",
+        "tag": "v1.3.0",
+        "released_at": "2026-10-08T23:04:05.8669542Z",
+        "channel": "Stable",
+        "release_notes": "Rate limits, spent quotas and the server-error breaker are reported as suspensions, so the server and the Web UI can show why AniList's jobs are waiting. The back-off itself is unchanged. A server error that carries `Retry-After` now lengthens the server-error wait instead of also reporting a rate limit.\n\nBuilt against the abstractions `6.0.0-alpha.101` release.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.101`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.Anilist/releases/download/v1.3.0/AniListMetadata-v1.3.0-any.zip",
+            "checksum": "sha256:b17f09cc57ab4b5a753b9f6c82992464b2018d29113f3614eca4cdc657861f32"
+          }
+        ]
+      },
+      {
+        "version": "1.2.1",
+        "tag": "v1.2.1",
+        "released_at": "2026-10-08T02:22:15.9718495Z",
+        "channel": "Stable",
+        "release_notes": "The plugin's configuration is now marked as a metadata provider configuration, so it registers with the provider rather than as a standalone configuration. Rebuilt against the abstractions `6.0.0-alpha.100` release, where the interfaces that tie a configuration to its provider moved into `Shoko.Abstractions.Config`.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.100`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.Anilist/releases/download/v1.2.1/AniListMetadata-v1.2.1-any.zip",
+            "checksum": "sha256:e206f2d4e820015b5dc51f1714087903d8aa3494f8896c4d32e22ae918266cfe"
+          }
+        ]
+      },
+      {
+        "version": "1.2.0",
+        "tag": "v1.2.0",
+        "released_at": "2026-10-06T21:28:17.3929346Z",
+        "channel": "Stable",
+        "release_notes": "Cast and crew are now switched on and off with the provider's `creator` and `character` kinds, both off by default, while studios stay on; the old download settings are gone. Airings are stored by their episode number, capped at AniList's episode count. Auto-linking handles anime with an unknown episode count better, using the next airing and the full schedule, and searches by the year of the regular broadcast.\n\nRebuilt against the abstractions `6.0.0-alpha.99` release.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.99`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.Anilist/releases/download/v1.2.0/AniListMetadata-v1.2.0-any.zip",
+            "checksum": "sha256:fb43527ca9d151f4802bae2a9d83a0d6d83205ae262a38dd3011c8b76c6188c9"
+          }
+        ]
+      },
+      {
+        "version": "1.1.0",
+        "tag": "v1.1.0",
+        "released_at": "2026-10-03T16:55:04.2090268Z",
+        "channel": "Stable",
+        "release_notes": "The plugin is now called AniList, and it fills in more of what Shoko shows. Anime, staff, characters and studios link to their pages on AniList. Staff, characters and studios can also be refreshed on their own when Shoko asks for one, for example a person who so far only appears as a name in a credit; an anime's refresh still writes them in full. The plugin also has its own icon and thumbnail now.\n\nRebuilt against the abstractions `6.0.0-alpha.98` release.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.98`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.Anilist/releases/download/v1.1.0/AniListMetadata-v1.1.0-any.zip",
+            "checksum": "sha256:3ca8fce40795d0efdc5becac55107bd29338fee1bcffdab6cb0a8bb4893a085b"
+          }
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "released_at": "2026-09-30T16:24:07.3584864Z",
+        "channel": "Stable",
+        "release_notes": "First release. Supplies AniList anime metadata to Shoko through its metadata provider contract, for the `anilist` metadata source: titles and overviews, images, cast and crew, tags, studios, relations, recommendations and broadcast times.\n\nSeries are matched by searching AniList for the anime's titles and scoring the results by title and air date, following the first prequel where that helps. Shoko's auto-linker then decides what to link. Auto-linking is off until an admin turns it on for the `anilist` source.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.95`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.Anilist/releases/download/v1.0.0/AniListMetadata-v1.0.0-any.zip",
+            "checksum": "sha256:46e53137c1c3c6b3089d06dada1b7d40335de7172d565a80c6fd28ebf7b40433"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "72a6ff39-2bff-534c-9216-d03cd38e7346",
+    "name": "Offline Importer",
+    "overview": "Plugin responsible for importing releases based on file names.",
+    "namespace": "offline",
+    "authors": "Shoko Team",
+    "repository_url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter",
+    "tags": [
+      "service-registration",
+      "release-provider",
+      "abstractions",
+      "filename",
+      "parser",
+      "regex",
+      "anidb"
+    ],
+    "thumbnail_url": "https://raw.githubusercontent.com/ShokoAnime/Shoko.Plugin.OfflineImporter/metadata/thumbnail.svg",
+    "icon_url": "https://raw.githubusercontent.com/ShokoAnime/Shoko.Plugin.OfflineImporter/metadata/icon.svg",
+    "is_meta": false,
+    "releases": [
+      {
+        "version": "2.1.0",
+        "tag": "v2.1.0",
+        "released_at": "2026-12-08T13:11:04.5343293Z",
+        "channel": "Stable",
+        "release_notes": "- A new built-in `cjk` parsing rule reads episode marks written in Japanese or Chinese, such as `第1巻`, `第01話`, `第3集` or `第2期 第3話`, with full-width digits or kanji numerals for both the season and the episode.\n- The parsing rules the plugin ships with are now kept apart from your own. Pick one under \"Built-in Rule\", such as \"Latin\" or \"TRaSH Anime\", and the rule follows it: only its name is stored, its regular expression is hidden, and it gets the current definition with each release. To change it, set \"Built-in Rule\" to \"None (your own rule)\"; the rule becomes your own, starting from the built-in rule's definition.\n- On upgrade, each rule that is an unedited copy of a shipped rule becomes a built-in rule, and `default` is renamed `latin`. A shipped rule you edited stays as you left it. A new built-in rule, such as `cjk`, is added once where it belongs among the others; one you remove stays removed.\n- The settings now carry a version, so each upgrade step runs once.\n- For plugin authors: `CustomParseRule.BuiltIn` and `OfflineImporterConfiguration.ConfigurationVersion` are new in `Shoko.Plugin.OfflineImporter.Abstractions`.\n\nRequires Shoko Server with `Shoko.Abstractions` `6.0.0`.",
+        "is_meta": false,
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v2.1.0/OfflineImporter-v2.1.0-any.zip",
+            "checksum": "sha256:f1bde6af5337b04ded592e8966ee476fce721776a629e9a87b53680b500a542d",
+            "packed_size": 199916,
+            "unpacked_size": 582554
+          }
+        ]
+      },
+      {
+        "version": "2.0.1",
+        "tag": "v2.0.1",
+        "released_at": "2026-11-27T20:12:04.865134Z",
+        "channel": "Stable",
+        "release_notes": "- Release tags are only stripped from a file name as whole words. Tags such as `eng`, `spa`, `ger`, `ita` and `rip` were also cut out of the middle of words, so \"Tokyo Revengers\" was read as \"Tokyo Revers\", \"Meitantei\" as \"Mentei\" and \"HorribleSubs\" as \"Horribls\". `DTV`, and `DivX` with its version number, are now read as tags too.\n- Built for the stable `Shoko.Abstractions` `6.0.0` of Shoko Server 6.0.0.\n\nRequires Shoko Server with `Shoko.Abstractions` `6.0.0`.",
+        "is_meta": false,
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v2.0.1/OfflineImporter-v2.0.1-any.zip",
+            "checksum": "sha256:1b5e688816b63fe0c5f80fef566acf8340eea1373ede46cf8eda0c958a5996e4",
+            "packed_size": 192309,
+            "unpacked_size": 554870
+          }
+        ]
+      },
+      {
+        "version": "2.0.0",
+        "tag": "v2.0.0",
+        "released_at": "2026-11-20T01:30:59.7018502Z",
+        "channel": "Stable",
+        "release_notes": "Opens the Offline Importer to other plugins and to the API. It now ships with its own NuGet package, `Shoko.Plugin.OfflineImporter.Abstractions`, released alongside the plugin with the same version. It is a major version because of the changes listed under **Changes** below, which can affect existing file names and settings.\n\n**For plugins**\n- `IOfflineMatchingService` runs your current parsing rules on a path and returns the `ParsedFileResult`. The result lists every ID tag it found in `IDs`, for any registered metadata source, with its type, depth and percentage range.\n- `IOfflineReleaseGroupService` gives access to the offline AniDB release group list. You can look a group up by ID or by name, getting one group or every group with that name. You can also list or fuzzy-search all groups, with the excluded groups and the preferred group for each shared name applied. It works even when the importer itself is set not to map groups. The group list is an unofficial copy of AniDB's groups, kept up to date by volunteers. It's refreshed daily, but it can miss new groups or lag behind AniDB.\n- `IOfflineAutoMatchService` decides whether a release is auto-matched, given any rules, video files and release.\n- The settings themselves, `OfflineImporterConfiguration`, live in the package under `Shoko.Plugin.OfflineImporter.Abstractions.Configuration`, with every rule type. Another plugin reads and changes the parsing rules, auto-match rules and release group settings by loading and saving them through the server's configuration service. Every save is validated, whoever makes it, and the importer picks it up at once.\n\n**API** (admins only, under `/api/plugin/offline/v1`)\n- `POST Match` matches one path or a list of them without importing or saving anything. Paths can be absolute or relative to a managed folder.\n- `ReleaseGroup` lists and searches the groups, with paged lists. It also has `ByName`, `{id}` and `Shared`.\n- The settings, rules included, go through the server's own configuration routes.\n\n**Matching**\n- ID tags in file and folder names accept typed prefixes for every source:\n  - `a`, `s` or `tv` for a series;\n  - `m` for a movie;\n  - `e` for an episode.\n  \n  A part on a movie also works, such as `m123'50`/`m123@50` for 0-50% of the movie with id 123.\n- A start with a trailing dash runs to the end: `e5'50-` is 50–100%.\n- For AniDB, a movie tag imports as the episode it is.\n- The importer now takes every AniDB episode tagged in the file name, not just the last value of the first tag.\n- Auto-match rules with episode ranges now match. Before this, the range check always failed.\n- Ranges are checked against episodes of any source, AniDB first. An `AnyCredits` range now matches credits.\n- The computed rule keys are no longer written to `offline-importer.json`.\n\n**Changes**\n- A single percentage in a part now always means from the start: `e5'50` is 0–50%, whatever comes before it in the tag. It used to count on from where the previous value's part ended, so a file named with several sizes in one tag now imports differently. Files already imported keep their ranges.\n- A custom parsing rule forces IDs of any source now, in `ForcedIDs`: a source and its IDs written as a tag without the brackets, such as `anidb` and `a123,e456`. Forced IDs come first in the parse result, marked as forced, and the importer prefers forced AniDB IDs over those tagged in the path. A rule's old forced AniDB anime and episode IDs are moved over when the settings load.\n- An AniDB group rule stores its group's name as `AnidbGroupName`. Existing rules show \"<unknown>\" until they are edited.\n\nRequires Shoko Server with `Shoko.Abstractions` `6.0.0-alpha.134`.",
+        "is_meta": false,
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v2.0.0/OfflineImporter-v2.0.0-any.zip",
+            "checksum": "sha256:38fbe45c9bef1ee549673b397272db7c5a53171225cd4d7e4f20c263fba8205f",
+            "packed_size": 192282,
+            "unpacked_size": 554862
+          }
+        ]
+      },
+      {
+        "version": "1.5.0",
+        "tag": "v1.5.0",
+        "released_at": "2026-11-16T19:47:17.4773279Z",
+        "channel": "Stable",
+        "release_notes": "Tells Shoko Server when it can only link files by hand. Without any auto-match rules in its configuration, the server's own searches now pass it by and none of its jobs are queued, and its availability says why: \"No auto-match rules are set up in the Offline Importer's configuration.\" Linking files by hand still asks it.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.132`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v1.5.0/OfflineImporter-v1.5.0-any.zip",
+            "checksum": "sha256:7a3777c6278650c3d1d4c8896f46d75d125ef63cb158398d52a6f04602d051cb",
+            "packed_size": 118859,
+            "unpacked_size": 352006
+          }
+        ]
+      },
+      {
+        "version": "1.4.0",
+        "tag": "v1.4.0",
+        "released_at": "2026-11-16T12:15:40.1084123Z",
+        "channel": "Stable",
+        "release_notes": "Turns on **Enable remote refresh** and **Map release group to AniDB** by default, so a file whose anime isn't in the local cache yet gets it fetched from AniDB, and release groups are matched to their AniDB groups. Settings you saved before keep their values.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.114`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v1.4.0/OfflineImporter-v1.4.0-any.zip",
+            "checksum": "sha256:52a08fa480850ae2ba09c76a353a56fd24a434ef4a2e871969118cd2c0d09e05",
+            "packed_size": 118711,
+            "unpacked_size": 351333
+          }
+        ]
+      },
+      {
+        "version": "1.3.1",
+        "tag": "v1.3.1",
+        "released_at": "2026-10-25T20:31:15.7621717Z",
+        "channel": "Stable",
+        "release_notes": "Reads a version that stands on its own before the release group, such as `…H264.v2-snk`, which no longer hides the group either, and cleans up `REPACK` like `PROPER`. Built for the new server contract, with the plugin class now generated from the project.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.114`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v1.3.1/OfflineImporter-v1.3.1-any.zip",
+            "checksum": "sha256:e56d89a6075751ad2cad4b3447aa278d23e991204986d169e940bb180300d5f8"
+          }
+        ]
+      },
+      {
+        "version": "1.3.0",
+        "tag": "v1.3.0",
+        "released_at": "2026-10-24T12:08:55.4212513Z",
+        "channel": "Stable",
+        "release_notes": "Adds release group exclusions and release group sources: an excluded group is never put on a release, and a source set for a group takes the place of the file name's guess. Auto-match group rules now match by group ID and ignore the case of names, and BluRay, Weekly and underscored sources are read from file names.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.113`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v1.3.0/OfflineImporter-v1.3.0-any.zip",
+            "checksum": "sha256:4efbc4aedd9339047ce00f14d53654cf87e3ecb3df1f86610bc29c059ca4ccce"
+          }
+        ]
+      },
+      {
+        "version": "1.2.1",
+        "tag": "v1.2.1",
+        "released_at": "2026-10-16T06:55:02.9568452Z",
+        "channel": "Stable",
+        "release_notes": "Built for the new server contract. Imports behave as before.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.108`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v1.2.1/OfflineImporter-v1.2.1-any.zip",
+            "checksum": "sha256:d91e75848ecdcd9e64a924c78acf8dcce428764af83cf495d021c541c3c9426e"
+          }
+        ]
+      },
+      {
+        "version": "1.2.0",
+        "tag": "v1.2.0",
+        "released_at": "2026-10-15T09:33:48.1369804Z",
+        "channel": "Stable",
+        "release_notes": "Its settings are now the plugin's own settings, so a client can open them from the plugin. Imports behave as before.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.107`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v1.2.0/OfflineImporter-v1.2.0-any.zip",
+            "checksum": "sha256:51dee7231bc0c40ea97d3de3cfb834e63b7b52c263332ba6634e95a6234bc227"
+          }
+        ]
+      },
+      {
+        "version": "1.1.4",
+        "tag": "v1.1.4",
+        "released_at": "2026-10-13T23:51:38.8270933Z",
+        "channel": "Stable",
+        "release_notes": "Dropped the tagline from the thumbnail. Imports behave as before.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.104`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v1.1.4/OfflineImporter-v1.1.4-any.zip",
+            "checksum": "sha256:9d7f0d4385dd0a7052878f2892b92da438a787ebd093e40824666bb957c08db9"
+          }
+        ]
+      },
+      {
+        "version": "1.1.3",
+        "tag": "v1.1.3",
+        "released_at": "2026-10-13T20:04:27.6290107Z",
+        "channel": "Stable",
+        "release_notes": "Added a thumbnail and an icon for the plugin. Imports behave as before.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.104`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v1.1.3/OfflineImporter-v1.1.3-any.zip",
+            "checksum": "sha256:d8e61492404da9074aecde261b3f3d9b63425315b7c5fb17b7f0ac3cff9991f6"
+          }
+        ]
+      },
+      {
+        "version": "1.1.2",
+        "tag": "v1.1.2",
+        "released_at": "2026-10-13T19:32:30.569504Z",
+        "channel": "Stable",
+        "release_notes": "Rebuilt against the abstractions `6.0.0-alpha.104` release, which moved the configuration UI attributes. Imports behave as before.\n\nThe plugin now lives in the Shoko organisation and is no longer bundled with the server; install it from the Shoko Core Repository.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.104`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v1.1.2/OfflineImporter-v1.1.2-any.zip",
+            "checksum": "sha256:4e692801ca9ae37a8d41f821613ed50bb39ff70bcd821ba3e982528e8d19c174"
+          }
+        ]
+      },
+      {
+        "version": "1.1.1",
+        "tag": "v1.1.1",
+        "released_at": "2026-10-06T21:11:31.4097162Z",
+        "channel": "Stable",
+        "release_notes": "Rebuilt against the abstractions `6.0.0-alpha.99` release. Imports behave as before.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.99`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v1.1.1/OfflineImporter-v1.1.1-any.zip",
+            "checksum": "sha256:d3a1fb0de14bd6cf4d984d4f019f70bd265217d6712c774503b05b2565f27b7c"
+          }
+        ]
+      },
+      {
+        "version": "1.1.0",
+        "tag": "v1.1.0",
+        "released_at": "2026-10-03T16:49:08.4090427Z",
+        "channel": "Stable",
+        "release_notes": "Two new parse rules recognise more file names: `pipes`, for names like `Show | Title Season 1 Episode 2.mkv`, and `kamba-special`, for a bare episode number between the show and the rest of the name. Thanks to @Kcronshaw for both (#2).\n\nRebuilt against the abstractions `6.0.0-alpha.98` release. Imports otherwise behave as before.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.98`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v1.1.0/OfflineImporter-v1.1.0-any.zip",
+            "checksum": "sha256:f9b6928fef6f1c79f7a6793019d9ef3fa99a75da13cdc92a496c2407f5c8833a"
+          }
+        ]
+      },
+      {
+        "version": "1.0.6",
+        "tag": "v1.0.6",
+        "released_at": "2026-09-30T15:53:33.6139134Z",
+        "channel": "Stable",
+        "release_notes": "Rebuilt against the metadata redesign in the current abstractions. Entries now carry a `MetadataGuid` as their ID, so the importer reads AniDB IDs from `AnidbID` and from each relation's `RelatedID`, and looks episodes up through the metadata service. Imports behave as before, including the order prequels and sequels are searched in.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.95`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v1.0.6/OfflineImporter-v1.0.6-any.zip",
+            "checksum": "sha256:53ac80185ba7a94939614f90ab33dfcfed282e1f342e37d0cad473d1d95baff0"
+          }
+        ]
+      },
+      {
+        "version": "1.0.5",
+        "tag": "v1.0.5",
+        "released_at": "2026-09-18T04:42:08.5382664Z",
+        "channel": "Stable",
+        "release_notes": "Rebuilt against the current abstractions, and moved release packaging onto `shoko-build` with the published manifest on the `metadata` branch.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.89`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v1.0.5/OfflineImporter-v1.0.5-any.zip",
+            "checksum": "sha256:33a2ba95afe3595c3a755f3f4ed127eb515120a8586daea196cc0f7b4546c75f"
+          }
+        ]
+      },
+      {
+        "version": "1.0.4",
+        "tag": "v1.0.4",
+        "source_revision": "e4658dea5944302699da67b83cdb68668805d356",
+        "released_at": "2026-07-12T00:22:32Z",
+        "channel": "Stable",
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v1.0.4/Shoko.Plugin.OfflineImporter-v1.0.4-any.zip",
+            "checksum": "1776c4118685c70aaf9c707f38a74d529f51d442a43cfcfafa16db8b38a1d6ee"
+          }
+        ]
+      },
+      {
+        "version": "1.0.3",
+        "tag": "v1.0.3",
+        "source_revision": "97dab2f60c1d13ab8f9575e44775c0b881f438e8",
+        "released_at": "2026-06-24T23:15:54Z",
+        "channel": "Stable",
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v1.0.3/Shoko.Plugin.OfflineImporter-v1.0.3-any.zip",
+            "checksum": "19badf3856deb6fd581aa744733a98a8ce45ca254a5e076a0b16e309b1afcd18"
+          }
+        ]
+      },
+      {
+        "version": "1.0.2",
+        "tag": "v1.0.2",
+        "source_revision": "e20a73a19026b5965e7415a22488f53c23a3c083",
+        "released_at": "2026-06-18T00:07:24Z",
+        "channel": "Stable",
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v1.0.2/Shoko.Plugin.OfflineImporter-v1.0.2-any.zip",
+            "checksum": "f9416819e5953915904af59b7a1a103b411a93b79ecb1510e5d6310f8d7b261f"
+          }
+        ]
+      },
+      {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "source_revision": "fa7a158f14907899cc604a957054d414c58bf4ed",
+        "released_at": "2026-05-19T11:54:01Z",
+        "channel": "Stable",
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v1.0.1/Shoko.Plugin.OfflineImporter-v1.0.1-any.zip",
+            "checksum": "6224d3dcae0145ba0429684e7980296edbc4f73a36e09a8b5a070e71cef8c33b"
+          }
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "source_revision": "b3540be19b715b2946c2ddc2b898b216fa216306",
+        "released_at": "2026-04-28T18:02:26Z",
+        "channel": "Stable",
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.OfflineImporter/releases/download/v1.0.0/Shoko.Plugin.OfflineImporter-v1.0.0-any.zip",
+            "checksum": "334643c45ee482a17317d4a8ef90c769f227579e8d2851a337dec26416dc5921"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "$schema": "https://raw.githubusercontent.com/ShokoAnime/ShokoServer/master/Shoko.BuildTools/manifest.schema.json",
+    "id": "85d0c34f-240f-4da3-8512-d0b45118a9f4",
+    "name": "TMDB",
+    "overview": "Supplies TMDB metadata for shows, movies, collections, people, studios and networks.",
+    "authors": "Shoko Team",
+    "repository_url": "https://github.com/ShokoAnime/Shoko.Plugin.Tmdb",
+    "tags": [
+      "service-registration",
+      "metadata-provider",
+      "metadata-auto-linker",
+      "metadata-movie-linker",
+      "metadata-series-linker",
+      "suspension-provider",
+      "tmdb"
+    ],
+    "thumbnail_url": "https://raw.githubusercontent.com/ShokoAnime/Shoko.Plugin.Tmdb/stable/source/Assets/thumbnail.svg",
+    "icon_url": "https://raw.githubusercontent.com/ShokoAnime/Shoko.Plugin.Tmdb/stable/source/Assets/icon.svg",
+    "releases": [
+      {
+        "version": "1.4.3.1",
+        "tag": "v1.4.3.1",
+        "released_at": "2026-12-30T05:22:27.0000000Z",
+        "channel": "Stable",
+        "release_notes": "Testing TMDB movie earleist date fetch fix in Shokfin.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/mikenitres/Shoko.Plugin.Tmdb/releases/download/v1.4.3.1/TMDB-v1.4.3.1-any.zip",
+            "checksum": "sha256:914317aac6755e7b1c5c3182161b14d5d2fbd25729d2abd75b5e7958ee4523a8",
+            "packed_size": 621351,
+            "unpacked_size": 2168886
+          }
+        ]
+      },
+      {
+        "version": "1.4.3",
+        "tag": "v1.4.3",
+        "released_at": "2026-12-24T04:38:38.8708096Z",
+        "channel": "Stable",
+        "release_notes": "A person's date of birth or death in year 1, which stands for an unknown year, is now kept as only its month and day instead of as a full date in year 1. People pick it up on their next refresh.\n\nRequires Shoko Server with `Shoko.Abstractions` `6.0.0`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.Tmdb/releases/download/v1.4.3/TMDB-v1.4.3-any.zip",
+            "checksum": "sha256:ec8a7a65456db0759a7f0898ee8c628e024acd69b82a10e00dd0388fbead5e1e",
+            "packed_size": 621473,
+            "unpacked_size": 2168734
+          }
+        ]
+      },
+      {
+        "version": "1.4.2",
+        "tag": "v1.4.2",
+        "released_at": "2026-11-29T02:01:48.7902773Z",
+        "channel": "Stable",
+        "release_notes": "An episode group or season that TMDB lists but cannot return is now skipped, keeping what was stored of it, instead of failing the whole show refresh.\n\nRequires Shoko Server with `Shoko.Abstractions` `6.0.0`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.Tmdb/releases/download/v1.4.2/TMDB-v1.4.2-any.zip",
+            "checksum": "sha256:37df1482091ff79f6d44f46c02f38ba5d306b0e406722a011bb70fadfb74c369",
+            "packed_size": 621131,
+            "unpacked_size": 2167898
+          }
+        ]
+      },
+      {
+        "version": "1.4.1",
+        "tag": "v1.4.1",
+        "released_at": "2026-11-27T20:12:04.4811136Z",
+        "channel": "Stable",
+        "release_notes": "Built for the stable `Shoko.Abstractions` `6.0.0` of Shoko Server 6.0.0. No other changes.\n\nRequires Shoko Server with `Shoko.Abstractions` `6.0.0`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.Tmdb/releases/download/v1.4.1/TMDB-v1.4.1-any.zip",
+            "checksum": "sha256:e9b2524cb8349f336962f78c57d4b721166ed0ad0cc40951c372b9a0a10c0412",
+            "packed_size": 620968,
+            "unpacked_size": 2167451
+          }
+        ]
+      },
+      {
+        "version": "1.4.0",
+        "tag": "v1.4.0",
+        "released_at": "2026-11-15T15:16:49.8059279Z",
+        "channel": "Stable",
+        "release_notes": "- New settings \"Download Cast and Crew\" and \"Download Networks\", both on by default. Turned off, TMDB isn't asked for credits and a show's networks aren't kept, and what's stored goes at the next refresh.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.131`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.Tmdb/releases/download/v1.4.0/TMDB-v1.4.0-any.zip",
+            "checksum": "sha256:7f132988beb4ab04cf46164aab0dea9011d84b0c81cd2815775ffe9e12ca1daa",
+            "packed_size": 620983,
+            "unpacked_size": 2167455
+          }
+        ]
+      },
+      {
+        "version": "1.3.0",
+        "tag": "v1.3.0",
+        "released_at": "2026-11-15T14:48:15.8691735Z",
+        "channel": "Stable",
+        "release_notes": "- Trailers: links to the official trailers and teasers TMDB lists on YouTube, up to three per show, movie and episode, in your preferred languages first (\"Store Trailer Links From TMDB\", on by default).\n- Characters: each cast credit now has its own character, keyed by TMDB's credit ID, so other plugins can link TMDB's cast to AniDB's characters. Existing entries get them on their next refresh.\n- Search marks adult shows as restricted.\n- Upgraded to TMDbLib 4.0.0, with TMDB's server and service-unavailable errors handled as before.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.131`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.Tmdb/releases/download/v1.3.0/TMDB-v1.3.0-any.zip",
+            "checksum": "sha256:f99cdf4377794af0c73e3483f524e69997171335c928a66e6d9d4d4a62a09c40",
+            "packed_size": 620219,
+            "unpacked_size": 2165098
+          }
+        ]
+      },
+      {
+        "version": "1.2.1",
+        "tag": "v1.2.1",
+        "released_at": "2026-10-25T20:31:20.3954923Z",
+        "channel": "Stable",
+        "release_notes": "Built for the new server contract, with the plugin class now generated from the project. Works as before.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.114`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.Tmdb/releases/download/v1.2.1/TMDB-v1.2.1-any.zip",
+            "checksum": "sha256:64ecf585a143ebee71d8f7824623d3ce36afd3625b2aba2099be051be8061c94"
+          }
+        ]
+      },
+      {
+        "version": "1.2.0",
+        "tag": "v1.2.0",
+        "released_at": "2026-10-16T06:55:14.0856342Z",
+        "channel": "Stable",
+        "release_notes": "People are now named like every other entry: TMDB's own name for a person is their main title, in American English or their own language when one of those translations gives the same name, and the names of their other translations are their official titles, region included. Their biographies are kept per language, English first. Seasons and people follow the episode title languages.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.108`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.Tmdb/releases/download/v1.2.0/TMDB-v1.2.0-any.zip",
+            "checksum": "sha256:9daebe0e15a17acaec4a5b19be748f991311af9cbad191bc08d5eb2778adf46c"
+          }
+        ]
+      },
+      {
+        "version": "1.1.0",
+        "tag": "v1.1.0",
+        "released_at": "2026-10-15T09:34:00.2741588Z",
+        "channel": "Stable",
+        "release_notes": "Its settings are now the plugin's own settings, so a client can open them from the plugin. Metadata behaves as before.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.107`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.Tmdb/releases/download/v1.1.0/TMDB-v1.1.0-any.zip",
+            "checksum": "sha256:497c8e72a2b44cc24c2abcbad134863f76c863843bbe740be87d22dfc4e0dc3e"
+          }
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "released_at": "2026-10-15T05:18:34.867127Z",
+        "channel": "Stable",
+        "release_notes": "First release as a plugin of its own, moved out of the server. Metadata behaves as before.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.105`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.Tmdb/releases/download/v1.0.0/TMDB-v1.0.0-any.zip",
+            "checksum": "sha256:d8f8128af712db04c146766cfe6f9ad4659bfd588efd86b133d58e4746f66bbd"
+          }
+        ]
+      }
+    ],
+    "type": "package"
+  },
+  {
+    "$schema": "https://raw.githubusercontent.com/ShokoAnime/ShokoServer/master/Shoko.BuildTools/manifest.schema.json",
+    "id": "8c8d75f2-cd0c-5c0b-9a9e-8c2c6d3e5f1a",
+    "name": "WebAOM",
+    "overview": "The legacy renamer, based on WebAOM's renamer. It covers basic file names and gets no new features. For a folder structure of your own or several managed folders, use the Lua renamer or a custom relocation provider.",
+    "authors": "Shoko Team",
+    "repository_url": "https://github.com/ShokoAnime/Shoko.Plugin.WebAOM",
+    "tags": ["relocator", "relocation-provider", "renamer"],
+    "thumbnail_url": "https://raw.githubusercontent.com/ShokoAnime/Shoko.Plugin.WebAOM/stable/source/Assets/thumbnail.svg",
+    "icon_url": "https://raw.githubusercontent.com/ShokoAnime/Shoko.Plugin.WebAOM/stable/source/Assets/icon.svg",
+    "releases": [
+      {
+        "version": "1.0.5",
+        "tag": "v1.0.5",
+        "released_at": "2026-11-27T20:11:54.1695795Z",
+        "channel": "Stable",
+        "release_notes": "Built for the stable `Shoko.Abstractions` `6.0.0` of Shoko Server 6.0.0. No other changes.\n\nRequires Shoko Server with `Shoko.Abstractions` `6.0.0`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.WebAOM/releases/download/v1.0.5/WebAOM-v1.0.5-any.zip",
+            "checksum": "sha256:3283bdf9c0f8d22bfb243d1f9d4a36f46dbd1257d6a5f1782cdb2ce375a23bd0",
+            "packed_size": 42188,
+            "unpacked_size": 102381
+          }
+        ]
+      },
+      {
+        "version": "1.0.4",
+        "tag": "v1.0.4",
+        "released_at": "2026-11-24T23:58:42.2171965Z",
+        "channel": "Stable",
+        "release_notes": "Titles keep their apostrophes again: a `DO ADD` line no longer strips them from what earlier lines added, so `Chi's Sweet Adventure` stays `Chi's Sweet Adventure` (ShokoAnime/ShokoServer#755).\n\nRequires Shoko Server with abstractions `6.0.0-alpha.114`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.WebAOM/releases/download/v1.0.4/WebAOM-v1.0.4-any.zip",
+            "checksum": "sha256:e61332f5f392fac2577b30b9cd3288034dfd9e0fbf0b63b8c2d9e67aa388a933",
+            "packed_size": 42186,
+            "unpacked_size": 102385
+          }
+        ]
+      },
+      {
+        "version": "1.0.3",
+        "tag": "v1.0.3",
+        "released_at": "2026-10-25T20:31:16.6943287Z",
+        "channel": "Stable",
+        "release_notes": "Built for the new server contract, with the plugin class now generated from the project. Renames behave as before.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.114`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.WebAOM/releases/download/v1.0.3/WebAOM-v1.0.3-any.zip",
+            "checksum": "sha256:514e0267081d6587e957457c9367061ed57c3a0888371e6faa0bc98c4399bb73"
+          }
+        ]
+      },
+      {
+        "version": "1.0.2",
+        "tag": "v1.0.2",
+        "released_at": "2026-10-16T06:54:59.45611Z",
+        "channel": "Stable",
+        "release_notes": "Built for the new server contract. Renames behave as before.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.108`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.WebAOM/releases/download/v1.0.2/WebAOM-v1.0.2-any.zip",
+            "checksum": "sha256:dd2582f5af19a20fb09b1bab4132e2dfa8c1c850322a8814fea6f31534be6545"
+          }
+        ]
+      },
+      {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "released_at": "2026-10-15T09:33:58.93155Z",
+        "channel": "Stable",
+        "release_notes": "Built for the new server contract. Renames behave as before.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.107`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.WebAOM/releases/download/v1.0.1/WebAOM-v1.0.1-any.zip",
+            "checksum": "sha256:38d7e33c83a949012ea13ccc380b7aa2051c298a528963777632f2d57e3049b6"
+          }
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "released_at": "2026-10-15T05:17:13.5323573Z",
+        "channel": "Stable",
+        "release_notes": "First release as a plugin of its own, moved out of the server. Renames behave as before.\n\nRequires Shoko Server with abstractions `6.0.0-alpha.105`.",
+        "dependencies": [],
+        "archives": [
+          {
+            "runtime": "any",
+            "abstraction": "6.0.0",
+            "url": "https://github.com/ShokoAnime/Shoko.Plugin.WebAOM/releases/download/v1.0.0/WebAOM-v1.0.0-any.zip",
+            "checksum": "sha256:261d2f61651f4c0f5cf0317fc2d2734644f4f5ef454b88e001825f044a755b9d"
+          }
+        ]
+      }
+    ],
+    "type": "package"
+  }
+]
